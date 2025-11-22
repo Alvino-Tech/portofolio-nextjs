@@ -9,10 +9,10 @@ Hubungi saya
 Tertarik untuk berkolaborasi atau sekadar menyapa? Jangan ragu untuk
 menghubungi saya melalui salah satu cara di bawah ini.
 </p>
-<p className="font-semibold">Email: <a href="mailto:halo@contoh.com"
-className="text-blue-500 hover:underline">halo@contoh.com</a></p>
-<p className="font-semibold">LinkedIn: <a href="#" className="text-blue-500
-hover:underline">Budi Sanjaya</a></p>
+<p className="font-semibold">Email: <a href="pratamaalvino517@gmail.com"
+className="text-blue-500 hover:underline">pratamaalvino517@gmail.com</a></p>
+<p className="font-semibold">WhatsApp: <a href="#" className="text-blue-500
+hover:underline">08970090908</a></p>
 </div>
 </main>
 );
