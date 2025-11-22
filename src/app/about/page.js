@@ -24,13 +24,13 @@ className="rounded-full shadow-lg"
 {/* Kolom Teks */}
 <div className="text-center md:text-left">
 <p className="mb-4 text-lg">
-Halo! Nama saya Budi, seorang siswa SMK yang sangat antusias dengan
+Halo! Nama saya Alvino, seorang siswa SMK yang sangat antusias dengan
 dunia pengembangan web. Saya mulai belajar koding sejak setahun yang lalu
 dan langsung jatuh cinta dengan proses mengubah ide menjadi aplikasi web
 yang interaktif.
 </p>
 <p className="text-lg">
-Saya fokus pada teknologi front-end modern seperti React dan Next.js,
+Saya fokus pada teknologi back-end,
 
 dan selalu bersemangat untuk mempelajari hal-hal baru.
 </p>
